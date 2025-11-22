@@ -1,0 +1,11 @@
+python-dotenv
+langchain-pinecone
+pinecone
+langchain-openai
+openai
+python-magic-bin
+langchain-community
+langchain
+langchain-text-splitters
+pypdf
+pinecone-client
